@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-label="happyDSP">
+  <title>happyDSP</title>
+  <rect x="0" y="0" width="192" height="192" rx="40" ry="40" fill="#0F4C81"/>
+  <g fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round">
+    <!-- h -->
+    <path d="M48 52 V140" stroke-width="16"/>
+    <path d="M48 100 C48 84 60 76 72 76 C84 76 92 84 92 100 V140" stroke-width="16"/>
+    <!-- D -->
+    <path d="M112 76 V140 H124 C142 140 152 126 152 108 C152 90 142 76 124 76 Z" stroke-width="14"/>
+  </g>
+  <!-- route dots -->
+  <circle cx="112" cy="52" r="7" fill="#FFFFFF"/>
+  <circle cx="132" cy="52" r="7" fill="#FFFFFF" fill-opacity="0.7"/>
+  <circle cx="152" cy="52" r="7" fill="#FFFFFF" fill-opacity="0.4"/>
+</svg>
