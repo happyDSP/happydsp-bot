@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "happydsp",
+  "version": "0.1.0",
+  "description": "Connect your agent to happyDSP: an OAuth-secured MCP connector, setup skills, and ready-made bot recipes for delivery fleet operations.",
+  "author": {
+    "name": "happyDSP",
+    "url": "https://happydsp.com"
+  },
+  "homepage": "https://github.com/happyDSP/happydsp-bot",
+  "repository": "https://github.com/happyDSP/happydsp-bot",
+  "license": "MIT",
+  "keywords": ["happydsp", "fleet", "dispatch", "operations", "mcp"]
+}

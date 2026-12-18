@@ -1,0 +1,19 @@
+{
+  "name": "happydsp",
+  "displayName": "happyDSP",
+  "version": "0.1.0",
+  "description": "Connect your agent to happyDSP: an OAuth-secured MCP connector, setup skills, and ready-made bot recipes for delivery fleet operations.",
+  "author": {
+    "name": "happyDSP",
+    "url": "https://happydsp.com"
+  },
+  "homepage": "https://github.com/happyDSP/happydsp-bot",
+  "repository": "https://github.com/happyDSP/happydsp-bot",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": ["happydsp", "fleet", "dispatch", "operations", "mcp"],
+  "category": "operations",
+  "tags": ["happydsp", "fleet", "dispatch", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

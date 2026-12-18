@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "happydsp": {
+      "type": "http",
+      "url": "https://mcp.happydsp.com/mcp"
+    }
+  }
+}
